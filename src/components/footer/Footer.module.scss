@@ -1,0 +1,124 @@
+.footer {
+  margin-top: 20px;
+  // margin: 0 !important;
+  background-color: var(--black);
+  // width: 1390px;
+  // height: 277px;
+  border-radius: 15px;
+  bottom: 1px;
+  font-family: var(--noto-sans);
+  padding: 35px;
+  .div {
+    // background-color: #fff;
+    width: 100%;
+    display: flex;  
+    color: var(--white);
+    align-items: center;
+    font-size: 17px;
+    font-weight: 400;
+    justify-content: space-between;
+
+    .apps {
+      // background-color: rebeccapurple;
+      margin: 0;
+      p {
+        padding-bottom: 15px;
+      }
+      img {
+        width: 160px;
+        // width: 135px;
+        height: 46px;
+        gap: 15px;
+      }
+    }
+  }
+
+  .socialMedia {
+    margin: 0;
+    gap: 15px;
+    display: flex;
+
+    .imgSocialMedia {
+      background-color: var(--white);
+      width: 60px;
+      height: 60px;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+
+    .imgSocialMediaActive {
+      display: none;
+      background-color: var(--white);
+      width: 60px;
+      height: 60px;
+      padding: 15px;
+      border-radius: 10px;   
+    }
+
+
+
+    .up {
+      display: flex;
+      height: 60px;
+      width: 120px;
+      border-radius: 10px;
+      color: var(--black);
+      background-color: var(--warm-grey);
+      padding: 15px 15px 13px;
+      margin-inline: 30px;
+
+      img {
+        // padding-inline: 5px;
+        width: 23px;
+        height: 18px;
+      }
+      &:hover{
+        background-color: var(--light-yellow);
+        transition: 0.9s;
+        padding: 15px;
+      }
+    }
+  }
+  .imgSocialMedia:nth-child(1) {
+    background-color: var(--light-yellow);
+  }
+  .imgSocialMedia:nth-child(1):hover {
+    background-color: var(--yellow);
+    // margin-bottom: 2px;
+    transition: 0.7s;
+  }
+  .imgSocialMedia:nth-child(2):hover{
+    background-color: var(--dim-grey);
+    transition: 0.7s;
+  }
+   .imgSocialMedia:nth-child(3):hover{
+    background-color: var(--dim-grey);
+    transition: 0.7s;
+  }
+   .imgSocialMedia:nth-child(4):hover{
+    background-color: var(--dim-grey);
+    transition: 0.7s;
+  }
+  // .imgSocialMedia:nth-child(1):active {
+  //   background-color: rebeccapurple;
+  //   .imgSocialMedia:nth-child(1){
+  //     display: none;
+  //   }
+  //   .imgSocialMediaActive:nth-child(1){
+  //     display: block;
+  //   }
+  //   // transition: 0.9s;
+
+  // }
+
+  .endWords {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid var(--dim-grey);
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--dim-grey);
+  }
+}
+

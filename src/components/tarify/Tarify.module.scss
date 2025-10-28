@@ -1,0 +1,130 @@
+.tarify {
+  margin: 0 auto;
+  text-align: center;
+  font-family: var(--noto-sans, "Noto Sans", Arial, sans-serif);
+
+  .title {
+    font-size: 32px;
+    // padding-block: 16px;
+    background-color: var(--warm-grey);
+    font-weight: 500;
+    padding: 20px;
+    border-radius: 15px;
+    line-height: 1.4;
+  }
+
+  .sliderWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    position: relative;
+    border-radius: 15px;
+    background-color: var(--white);
+    // margin-inline: 100px;
+    padding-block: 30px;
+    margin-top: 30px;
+  }
+
+  .swiper {
+    // flex: 1;
+    // min-width: 0;
+    background: var(--white);
+    .image {
+      // width: 776px;
+      max-width: 100%;
+      height: auto;
+      // margin: 0 auto;
+      border-radius: 15px;
+      padding-top: 54px;
+    }
+  }
+
+  .customPrev,
+  .customNext {
+    width: 56px;
+    height: 56px;
+    background-color: var(--warm-grey);
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    // transform: translateY(-50%);
+    z-index: 2;
+    // background-color: darkblue;
+    img {
+      width: 14px;
+      height: 28px;
+    }
+  }
+  .customPrev {
+    left: 25px;
+  }
+  .customNext {
+    right: 25px;
+    // background-color: darkmagenta;
+  }
+
+  .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin: 18px 0 22px;
+    // background-color: rebeccapurple;
+  }
+
+  .btn {
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--black);
+    cursor: pointer;
+    position: relative;
+    padding: 6px 6px 4px;
+    margin: 0 2px;
+    border-radius: 7px;
+    transition: color 0.2s, background 0.2s;
+    // background-color: rebeccapurple;
+
+    &.btnactive::after {
+      content: "";
+      display: block;
+      height: 3px;
+      background: var(--yellow);
+      border-radius: 2px;
+      width: 100%;
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+    }
+  }
+
+  .cta {
+    background-color: var(--black);
+    color: var(--white);
+    border: none;
+    padding: 14px 30px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background 0.9s, color 0.2s;
+    width: 100%;
+    margin-top: 8px;
+
+    &:hover {
+      background: var(--white);
+      color: var(--black);
+      // border: 1px solid var(--black);
+    }
+  }
+
+
+     
+}

@@ -1,0 +1,65 @@
+.video{
+    font-family: var(--noto-sans);
+    
+    p{
+        font-size: 32px;
+        font-weight: 500;
+        text-align: center;
+        margin-top: 70px;
+        margin-bottom: 40px;
+
+    }
+
+    .swipperees{
+        max-width: 120%;
+        // height: 300px;
+
+    }
+
+    // .image{
+    //     height: 40vh;
+    //     max-width: 100%;
+    //     margin-bottom: 40px;
+    // }
+
+.slideContainer {
+  display: flex;
+//   gap: 10px; 
+  gap: 25px;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.image {
+//   width: 30%;
+  height: 300px;
+  object-fit: cover;
+  margin-bottom: 40px;
+}
+
+
+
+:global{
+    .swiper-pagination-bullet {
+    background-color: var(--dim-grey);
+    width: 40px;
+    height: 6px;
+    margin: 0 6px !important;
+    opacity: 1; 
+    transition: all 0.3s ease;
+  }
+
+  //active
+  .swiper-pagination-bullet-active {
+    background-color: var(--black);
+    width: 80px;
+    // transform: scale(1.4); //чуть больше
+    box-shadow: 0 0 6px var(--dim-grey);
+  }
+
+  .swiper-pagination-bullet {
+    border-radius: 3px;
+  }
+}
+}

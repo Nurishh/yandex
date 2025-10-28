@@ -1,0 +1,87 @@
+.bank {
+  font-family: var(--noto-sans);
+//   min-width: 100% !important;
+
+  .sposob {
+    font-size: 32px;
+    font-weight: 500;
+    font-size: 32px;
+    text-align: center;
+    margin-top: 70px;
+    margin-bottom: 10px;
+
+
+    // font-style: Medium;
+    // line-height: 100%;
+    // letter-spacing: 0%;
+  }
+
+  .text {
+    font-size: 18px;
+    font-weight: 400px;
+    text-align: center;
+    margin-bottom: 50px;
+    // line-height: 1.4;
+    line-height: 1.5;
+  }
+  .swipperee {
+    max-width: 100% !important;
+    min-width: 100%;
+  }
+
+  .image {
+    width: 100%;
+    height: 304px;
+    object-fit: contain;
+    border-radius: 10px;
+    transition: all 0.4s ease;
+    // filter: grayscale(50%) brightness(0.8);
+    margin-bottom: 45px;
+    // margin-inline: -20px;
+  }
+
+  :global {
+    .swiper-pagination-bullet {
+      background-color: var(--dim-grey);
+      width: 12px;
+      height: 12px;
+      margin: 0 6px !important;
+      opacity: 1; //прозрачность
+      transition: all 0.3s ease;
+    }
+
+    //active
+    .swiper-pagination-bullet-active {
+      background-color: var(--black);
+      // transform: scale(1.4); //чуть больше
+      box-shadow: 0 0 6px var(--dim-grey);
+    }
+
+    .swiper-pagination-bullet {
+      border-radius: 50%;
+    }
+    //   tochki blije slaideru
+    .swiper-pagination {
+      margin-top: 150px;
+    }
+
+    .swiper-slide-active .image {
+      transform: scale(1.1);
+      filter: grayscale(0%) brightness(1);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      border: 2px solid rebeccapurple;
+    }
+
+    /* Соседние слайды */
+    .swiper-slide-next .image,
+    .swiper-slide-prev .image {
+      transform: scale(0.95);
+      filter: grayscale(30%) brightness(0.9);
+    }
+  }
+
+  //   .bankName {
+  //     font-size: 14px;
+  //     margin-top: 10px;
+  //   }
+}

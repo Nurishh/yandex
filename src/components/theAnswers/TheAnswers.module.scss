@@ -1,0 +1,85 @@
+.div {
+  background-color: var(--warm-grey);
+  font-family: var(--noto-sans);
+  border-radius: 15px;
+}
+
+.container {
+  max-width: 1070px;
+  margin: 0 auto;
+  padding-top: 40px;
+  margin-top: 80px;
+
+  .otvety {
+    font-size: 30px;
+    text-align: center;
+    color: var(--black);
+    font-weight: 500;
+    margin-bottom: 35px;
+  }
+
+  .details {
+    border-bottom: 1px solid var(--dim-grey);
+    padding: 15px 0;
+  }
+
+  summary {
+    list-style: none;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--black);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    outline: none;
+
+    &::marker {
+      display: none; // -треугольник браузера
+    }
+  }
+
+  summary::after {
+    content: url("../../assets/images/svg/Vector.svg");
+    transition: transform 0.6s ease;
+    color: var(--black);
+  }
+
+  details[open] summary::after {
+    transform: rotate(90deg);
+  }
+
+  .question {
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--black);
+    margin-top: 10px;
+    line-height: 1.6;
+  }
+
+  .p {
+    padding-top: 35px;
+    font-size: 20px;
+    text-align: center;
+    color: var(--black);
+  }
+
+  .button {
+    background-color: var(--black);
+    color: var(--white);
+    border: none;
+    padding: 15px 0;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background 0.7s, color 0.8s;
+    width: 100%;
+    margin: 30px 0;
+
+    &:hover {
+      background: var(--white);
+      color: var(--black);
+    }
+  }
+}

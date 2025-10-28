@@ -1,0 +1,24 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Merienda:wght@300..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Yellowtail&display=swap');
+
+
+* {
+  margin: 0 auto;
+  border: 0;
+  padding: 0;
+  box-sizing: border-box;
+  max-width: 99.3%;
+}
+// body{
+//   margin: 0 auto;
+// }
+:root {
+  --warm-grey: #f3f0e7;
+  --dim-grey: #737373;
+  --light-yellow: #ffde40;
+  --yellow: #ffc806;
+  --black: #1e1e1e;
+  --white: #ffffff;
+
+  --noto-sans: "Noto Sans", sans-serif;
+}
